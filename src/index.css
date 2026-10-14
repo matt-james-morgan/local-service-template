@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "./base.css";
+
+/* Bold and friendly: off-white, near-black, electric lime */
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-bg: #fbfaf6;
+  --color-surface: #ffffff;
+  --color-ink: #121212;
+  --color-muted: #5c5c57;
+  --color-line: #e7e5dd;
+  --color-brand: #121212;
+  --color-brand-ink: #ffffff;
+  --color-lime: #d4f55c;
+  --color-lime-ink: #1d2600;
+
+  --radius-button: 9999px;
+  --radius-field: 1rem;
+  --radius-card: 1.75rem;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
