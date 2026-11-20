@@ -4,6 +4,8 @@ A mobile-first website template for local service businesses — dog walkers, cl
 
 **Sections:** Hero with rating + quote/text buttons · Pricing cards · Why us + photo grid · Reviews & service area · FAQ · Quote request form
 
+**Setting up a new client? Start with [SETUP.md](SETUP.md):** what to ask the client for.
+
 ## Quick start
 
 ```sh
